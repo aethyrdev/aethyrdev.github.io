@@ -1,0 +1,152 @@
+* {
+    font-family: monospace;
+    color: slategray;
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+p {
+    color: slategray;
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
+
+h1 {
+    margin: 40px;
+    font-size: 2.25rem;
+    text-align: center;
+    color: darkslategray;
+}
+
+h2 {
+    color: darkslategray;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+h3 {
+    color: darkslategray;
+    margin: 0 0 5px 0;
+    font-size: 1.5rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: PowderBlue;
+}
+
+.link {
+    margin: 15px 25px 15px 25px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: DarkSlateGray;
+}
+
+.link:hover {
+    color: SlateGray;
+}
+
+.logo {
+    font-size: 1.5rem;
+}
+
+.game-title {
+    margin: 0 0 15px 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: darkslategray;
+}
+
+.developer-name {
+    color:slategray;
+    font-size: 1.5rem;
+    font-weight: 300
+}
+
+.divider {
+    width: 75%;
+    margin: 20px auto;
+    color: lightgray;
+}
+
+.card {
+    width: 75%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.card-left {
+    flex: 1;
+    text-align: center;
+}
+
+.card-right {
+    flex: 1.3;
+    text-align: left;
+}
+
+.project-img {
+    display: block;
+    margin: auto;
+    width: 50%;
+    height: 50%;
+    aspect-ratio: 1 / 1;
+    border: 4px solid powderblue;
+    border-radius: 5%;
+    box-shadow: 0 10px 20px -5px 
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 75%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: aliceblue;
+    border: 4px solid powderblue;
+    border-radius: 16px;
+    box-shadow: 10px 10px 20px -5px;
+}
+
+.textbox {
+    background-color: aliceblue;
+    padding: 16px;
+    border: 4px solid powderblue;
+    border-radius: 32px;
+    width: 50%;
+    margin: 8px auto;
+}
+
+.button {
+    display: flex;
+    background-color: powderblue;
+    color: darkslategray;
+    width: fit-content;
+    margin: 16px 0;
+    padding: 12px;
+    border-radius: 16px;
+    text-decoration: none;
+}
+
+.button:hover {
+    color: slategray;
+}
+
+.button-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.itch {
+    display: flex;
+    width: 100px;
+    margin: 0;
+    padding: 12px;
+}
