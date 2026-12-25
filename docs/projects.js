@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
             image: "images/21yah.png",
             overview: "",
             contributions: "Boss behavior and mechanics, mainly utilizing UE5's AI navigation. This includes a behavior tree, tasks for the boss to respond to the tree's state changes, a blueprint interface, and animation blueprints with state machines.",
-            video: "",
+            video: "https://www.youtube.com/watch?v=fY5yvkUZLyo",
             itch: ""
         }
     ];
