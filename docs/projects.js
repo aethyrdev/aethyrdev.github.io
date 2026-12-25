@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "2100 Years After Humanity",
             developer: "Semester Project",
             subtitle: "Programmer / Unreal Engine (Blueprints)",
-            image: "",
+            image: "images/21yah.jpg",
             overview: "",
             contributions: "Boss behavior and mechanics, mainly utilizing UE5's AI navigation. This includes a behavior tree, tasks for the boss to respond to the tree's state changes, a blueprint interface, and animation blueprints with state machines.",
             video: "",
