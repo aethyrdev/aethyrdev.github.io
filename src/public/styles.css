@@ -4,40 +4,57 @@
 }
 
 body {
-    background-color: antiquewhite;
+    color: aliceblue;
 }
 
 p {
     color: slategray;
     font-size: 1.2rem;
-    margin: 5px 0;
+    margin: 5px 0 15px 0;
+}
+
+.title {
+    font-size: 3rem;
+    margin: 80px 40px 5px 40px;
+}
+
+.subtitle {
+    margin: 0 0 15px 0;
+    color: slategray;
 }
 
 h1 {
-    margin: 40px;
-    font-size: 2.25rem;
+    margin: 25px;
+    font-size: 2.5rem;
     text-align: center;
     color: darkslategray;
 }
 
 h2 {
+    margin: 40px;
+    font-size: 2rem;
+    text-align: center;
+    color: darkslategray;
+}
+
+h3 {
     color: darkslategray;
     font-size: 2.5rem;
     margin: 0;
 }
 
-h3 {
+h4 {
     color: darkslategray;
-    margin: 0 0 5px 0;
     font-size: 1.5rem;
+    margin: 0 0 5px 0;
 }
 
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    background-color: PowderBlue;
+    padding: 0 12.5%;
+    background-color: lightblue;
 }
 
 .link {
@@ -56,10 +73,16 @@ h3 {
 }
 
 .game-title {
-    margin: 0 0 15px 0;
+    margin: 0 0 0 0;
     font-size: 2.5rem;
     font-weight: 700;
     color: darkslategray;
+}
+
+.game-subtitle {
+    color: slategray;
+    margin: 15px 0;
+    font-size: 1.5rem;
 }
 
 .developer-name {
@@ -74,42 +97,63 @@ h3 {
     color: lightgray;
 }
 
-.card {
-    width: 75%;
-    margin: 0 auto;
-    text-align: center;
-}
-
 .card-left {
-    flex: 1;
+    flex: 0.5;
     text-align: center;
 }
 
 .card-right {
     flex: 1.3;
     text-align: left;
+    background-color: aliceblue;
+    padding: 32px;
+    border-radius: 32px;
+    margin: 8px auto;
+}
+
+.card-bottom {
+    display: flex;
+    flex: 0 0 100%;
+    justify-content: center;
+}
+
+.card-bottom iframe {
+    aspect-ratio: 16 / 9;
+    border: 8px solid white;
+    border-radius: 16px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+}
+
+hr.mini {
+  width: 30%;
 }
 
 .project-img {
     display: block;
     margin: auto;
-    width: 50%;
-    height: 50%;
+    width: 75%;
+    height: 75%;
     aspect-ratio: 1 / 1;
-    border: 4px solid powderblue;
+    border: 8px solid aliceblue;
     border-radius: 5%;
     box-shadow: 0 10px 20px -5px 
 }
 
 .container {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 40px;
     width: 75%;
     margin: 30px auto;
     padding: 30px;
-    background-color: aliceblue;
-    border: 4px solid powderblue;
+    background-color: lightblue;
+    border: 4px solid white;
     border-radius: 16px;
     box-shadow: 10px 10px 20px -5px;
 }
@@ -117,15 +161,20 @@ h3 {
 .textbox {
     background-color: aliceblue;
     padding: 16px;
-    border: 4px solid powderblue;
     border-radius: 32px;
     width: 50%;
-    margin: 8px auto;
+    margin: 16px auto;
+}
+
+.shadow {
+    box-shadow: 0 5px 20px -5px; 
 }
 
 .button {
     display: flex;
-    background-color: powderblue;
+    justify-content: center;
+    align-items: center;
+    background-color: lightblue;
     color: darkslategray;
     width: fit-content;
     margin: 16px 0;
@@ -140,6 +189,7 @@ h3 {
 
 .button-group {
     display: flex;
+    justify-content: center;
     align-items: center;
     gap: 15px;
 }

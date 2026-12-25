@@ -3,22 +3,33 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Beyond The Nest",
             developer: "Silver Eclipse Studios",
-            subtitle: "Unity (C#) / Gameplay Programmer",
+            subtitle: "Gameplay Programmer / Unity (C#)",
             image: "images/beyond.png",
-            overview: "Bird, Watching is a 3D puzzle-movement game that presents the player with narrative driven puzzles scattered throughout suburban neighborhood homes and yards. Being a bird, every home becomes a playground seen through a free, playful lens, different from what the player is accustomed to in real life.",
+            overview: "Beyond The Nest is a 3D puzzle-movement game that presents the player with narrative driven puzzles scattered throughout suburban neighborhood homes and yards.",
             contributions: "Data driven item system, audio manager.",
-            link: "",
-            itch: ""
+            video: "https://www.youtube.com/embed/EP1dUNHPoDs?si=5Yq0rpmauOUW1F_s",
+            itch: "",
+            link: "beyondthenest.html"
         },
         {
             title: "Laughing Gas",
             developer: "Game Jam",
-            subtitle: "Godot / Programmer",
+            subtitle: "Developer / Godot",
             image: "images/gas.png",
-            overview: "",
-            contributions: "Game Jam project.",
-            link: "",
+            overview: "You are locked in a bunker until 6 AM. Weasel your way through a trove of enemies, fixing generators to keep yourself from suffocating in toxic gas.",
+            contributions: "Modular scenes for procedural environment, player states, and flashlight mechanics.",
+            video: "",
             itch: "https://ancientstraits.itch.io/laughing-gas"
+        },
+        {
+            title: "2100 Years After Humanity",
+            developer: "Semester Project",
+            subtitle: "Programmer / Unreal Engine (Blueprints)",
+            image: "",
+            overview: "",
+            contributions: "Boss behavior and mechanics, mainly utilizing UE5's AI navigation. This includes a behavior tree, tasks for the boss to respond to the tree's state changes, a blueprint interface, and animation blueprints with state machines.",
+            video: "",
+            itch: ""
         }
     ];
 
@@ -28,22 +39,19 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="card-left">
                 <img src="${project.image}" class="project-img">
 
-                <div class="textbox">
-                    <h2>${project.title}</h2>
-                    <h3 class="developer-name">(${project.developer})</h3>
-                    <p>${project.subtitle}</p>
-                </div>
             </div>
             
             <div class="card-right">
-                <h2 class="game-title">
-                    ${project.title} <span class="developer-name">(${project.developer})</span>
-                </h2>
+                <h3 class="game-title">
+                    ${project.title} <span class="game-subtitle">(${project.developer})</span>
+                </h3>
 
-                <h3>Game Overview</h3>
+                <h4 class="game-subtitle">${project.subtitle}</h4>
+
+                <h4>Game Overview:</h4>
                 <p>${project.overview}</p>
 
-                <h3>Contributions</h3>
+                <h4>Contributions:</h4>
                 <p>${project.contributions}</p>
 
                 <div class="button-group">
@@ -55,6 +63,22 @@ document.addEventListener("DOMContentLoaded", () => {
                     : ''}
                 </div>
             </div>
+
+            <div class="card-bottom">
+                ${project.video ? `
+                    <iframe 
+                        width="720"
+                        height="400"
+                        src="${project.video}"
+                        title=""
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>`
+                : ''}
+            </div>
+
         </div>
     `;
 
