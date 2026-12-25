@@ -2,7 +2,7 @@ const express = require('express');
 const path = require('path');
 const app = express();
 
-app.use(express.static(path.join(__dirname, 'src', 'public')));
+app.use(express.static(path.join(__dirname, 'root')));
 
 app.listen(3000, () => {
   console.log('Portfolio running at http://localhost:3000');
