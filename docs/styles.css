@@ -200,3 +200,7 @@ hr.mini {
     margin: 0;
     padding: 12px;
 }
+
+.left-align {
+    text-align: left;
+}
