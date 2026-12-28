@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <div>
                 <a href="/index.html" class="link">Projects</a>
                 <a href="/blog.html" class="link">Blog</a>
-                <a href="/resume.html" class="link">Resume</a>
+                <a href="resume.pdf" target="_blank" rel="noopener" class="link">Resume</a>
                 <a href="/about.html" class="link">About</a>
             </div>
         </nav>
