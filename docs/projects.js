@@ -19,26 +19,27 @@ document.addEventListener("DOMContentLoaded", () => {
             overview: "You are locked in a bunker until 6 AM. Weasel your way through a trove of enemies, fixing generators to keep yourself from suffocating in toxic gas.",
             contributions: "Modular scenes for procedural environment, player states, and flashlight mechanics.",
             video: "",
-            itch: "https://ancientstraits.itch.io/laughing-gas"
+            itch: "https://ancientstraits.itch.io/laughing-gas",
+            link: "laughinggas.html"
         },
         {
             title: "2100 Years After Humanity",
             developer: "Semester Project",
-            subtitle: "Programmer / Unreal Engine (Blueprints)",
+            subtitle: "Programmer / Unreal Engine 5",
             image: "images/21yah.png",
             overview: "",
             contributions: "Boss behavior and mechanics, mainly utilizing UE5's AI navigation. This includes a behavior tree, tasks for the boss to respond to the tree's state changes, a blueprint interface, and animation blueprints with state machines.",
             video: "https://www.youtube.com/embed/fY5yvkUZLyo",
-            itch: ""
+            itch: "",
+            link: "21yah.html"
         }
     ];
 
     const createProjectHTML = (project) => `
         <hr class="divider">
-        <div class="container">
+        <div class="card">
             <div class="card-left">
                 <img src="${project.image}" class="project-img">
-
             </div>
             
             <div class="card-right">

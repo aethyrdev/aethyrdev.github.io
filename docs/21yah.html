@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adam Hendrickson</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script src="/navbar.js"></script>
+    <img src="images/21yah.png" class="game-img">
+    <h1 class="title reduce-margin">2100 Years After Humanity</h1>
+    <h2 class="subtitle">Semester Project</h2>
+    <hr class="mini">
+
+    <div class="container">
+        <div class="textbox card-single">
+            <h2 class="reduce-margin left-align">
+                Title: <span class="h2-light">2100 Years After Humanity</span>
+            </h2>
+            <h2 class="reduce-margin left-align">
+                Role: <span class="h2-light">Gameplay Programmer</span>
+            </h2>
+            <h2 class="reduce-margin left-align">
+                Tools: <span class="h2-light">Unreal Engine 5</span>
+            </h2>
+        </div>
+
+        <hr class="card">
+
+        <div class="textbox card-single">
+            <h2 class="reduce-margin left-align">Role Overview:</h2>
+            <ul>
+                <p>I was primarily tasked with designing and programming the boss mechanics for this project. To do this, I utilized UE5's AI navigation, a behavior tree, tasks for the boss to respond to the tree's state changes, a blueprint interface, and an animation blueprint with state machines.</p>
+            </ul>
+            <h2 class="reduce-margin left-align">Contributions:</h2>
+            <ul>
+                <li>AI behavior tree</li>
+                <li>Behavior tasks</li>
+                <li>Whiteboard management</li>
+                <li>Animation blueprints</li>
+            </ul>
+        </div>
+
+        <hr class="card">
+
+        <div class="textbox card-single">
+            <h2 class="reduce-margin left-align">Tree Structure</h2>
+            <img src="images/21yah/bt1.png" class="fill-card"/>
+            <img src="images/21yah/bt2.png" class="fill-card"/>
+            <ul>
+                <p>
+                    The behavior tree is split into two segments: the first and second phases of the boss fight. This is determined by the current health of the boss, and is swapped using a selector.
+                    The first phase has three distance based actions for short, medium, and long ranged attacks. The second phase only has short and medium, emphasizing a rush on the player.
+                    Most tasks on the tree are ran based on blackboard keys that are being updated every tick within the boss blueprint, and are essential for the boss and the tree to communicate which branch of the tree should be running.
+                </p>
+            </ul>
+            <h2 class="reduce-margin left-align">Tasks</h2>
+            <ul>
+                <li>Chase Target - Walk towards the player until the target is reached.</li>
+                <li>Lunge - Jump towards the player and generate a shockwave.</li>
+                <li>Energy Cannon - Shoot an energy orb at the player and generate an area of effect hitbox.</li>
+                <li>Turret - Shoot bullets towards the player.</li>
+                <li>Light Attack - Initiate a light attack combo sequence.</li>
+                <li>Heavy Attack - Initiate a heavy attack combo sequence.</li>
+                <li>Grapple - Grapple the player towards the boss.</li>
+                <li>Charge - Run towards the initial player direction and delay for recovery.</li>
+                <li>Second Phase - Primes the blackboard keys for a second phase.</li>
+            </ul>
+
+            <div class="container-split">
+                <img src="images/21yah/task1.png">
+                <img src="images/21yah/task2.png">
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
